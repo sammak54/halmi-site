@@ -1,0 +1,6 @@
+# 예전 주소(halmi-site.netlify.app)로 들어오면 새 주소 helmi.kr로 보냅니다.
+[[redirects]]
+  from = "/*"
+  to = "https://helmi.kr/:splat"
+  status = 301
+  force = true
