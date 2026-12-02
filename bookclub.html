@@ -187,10 +187,16 @@ h1,h2,h3{font-weight:800;letter-spacing:-.035em}
 .foot a{color:#e2c58c}
 .hero .btn.line{background:#fff;color:var(--ink);border:1.5px solid #d6cab4}
 .hero .btn.line:hover{background:var(--ivory)}
+
+/* 메뉴 9개 간격 */
+.topNav a{white-space:nowrap}
+@media(min-width:1001px){.topNav{gap:24px}}
+@media(max-width:1240px) and (min-width:901px){.topNav{gap:14px;font-size:15px}.topNav .topContact{padding:10px 14px}}
+@media(max-width:1100px) and (min-width:901px){.brand{font-size:0;gap:0}.brand .brandMark{font-size:21px}.topIn{gap:12px}}
 </style></head>
 <body>
 <header class="top"><div class="wrap topIn"><a class="brand" href="index.html"><span class="brandMark">핼</span>핼미스마트센터</a>
-<button class="menu" aria-controls="topNav" aria-expanded="false">메뉴</button><nav class="topNav" id="topNav" aria-label="주요 메뉴"><a href="about.html">대표 소개</a><a href="journey.html">배움의 순서</a><a href="masil.html">마실책방</a><a class="on" href="bookclub.html" aria-current="page">독서모임</a><a href="sns.html">SNS 배우기</a><a href="writing.html">글쓰기</a><a href="business.html">사업장 소개</a><a class="topContact" href="contact.html">문의하기 ›</a></nav></div></header><nav class="crumb" aria-label="현재 위치"><div class="wrap"><a href="index.html">처음 화면</a><span>›</span><b>독서모임</b></div></nav>
+<button class="menu" aria-controls="topNav" aria-expanded="false">메뉴</button><nav class="topNav" id="topNav" aria-label="주요 메뉴"><a href="about.html">대표 소개</a><a href="journey.html">배움의 순서</a><a href="masil.html">마실책방</a><a href="books.html">핼미 서재</a><a class="on" href="bookclub.html" aria-current="page">독서모임</a><a href="sns.html">SNS 배우기</a><a href="writing.html">글쓰기</a><a href="business.html">사업장 소개</a><a class="topContact" href="contact.html">문의하기 ›</a></nav></div></header><nav class="crumb" aria-label="현재 위치"><div class="wrap"><a href="index.html">처음 화면</a><span>›</span><b>독서모임</b></div></nav>
 
 <main>
 <section class="hero" id="top"><div class="wrap heroGrid">
