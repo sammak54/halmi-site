@@ -120,6 +120,73 @@ a:focus-visible{outline:3px solid #e9b949;outline-offset:3px;border-radius:6px}
 .moreGrid a.home{background:var(--deep);color:#f6f1e6;border-color:var(--deep)}
 .moreGrid a.home:after{color:var(--gold-l)}
 @media(max-width:900px){.moreGrid{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== 색상 테마: 크림 + 네이비 포인트 ===== */
+:root{--ink:#1f2a3d;--deep:#22345a;--teal:#22345a;--ivory:#f6f1e7;--paper:#fdfbf7;--gold:#c9a765;--gold-l:#e2c58c;--gold-d:#8a6a2c;--line:#e8dfcf;--muted:#5b5346;--shadow:0 1px 2px rgba(60,45,30,.05),0 18px 40px -24px rgba(60,45,30,.28);--shadow-lg:0 2px 6px rgba(60,45,30,.07),0 40px 70px -36px rgba(60,45,30,.45)}
+.ribbon,.foot{background:#1f2a3d}
+.foot{color:#e9e2d6}.foot small{color:#bdb3a4}
+.topNav .topContact:hover,.btn:hover,.hubCard:hover .go,.topNav .topContact.on{background:#2f4677}
+.menu{border-color:#d6cab4}
+.btn.secondary:hover{background:rgba(0,0,0,.04)}
+.intro,.hubCard p,.tvQuote .qs{color:#5b5346}
+.book p,.bookNote{color:#5b5346}
+.stepNo,.steps b,.writeList b,.tvQuote .qm,.book .ph{color:#8a6a2c}
+.steps,.steps li{border-color:#d6cab4}
+.writeList div,.bizChips li{border-color:#e8dfcf}
+.book .ph{border-color:#d6cab4}
+.hero{background:linear-gradient(180deg,#fdfbf7 0%,#f6f1e7 100%);color:#1f2a3d}
+.hero h1{color:#1f2a3d}
+.hero h1 em{color:#8a6a2c}
+.kicker{color:#8a6a2c}.kicker:before{background:#8a6a2c}
+.heroLead{color:#5b5346}
+.heroFine{color:#5b5346}
+.hero .btn{background:#22345a;color:#fff}
+.hero .btn:hover{background:#2f4677}
+.hero .btn.secondary{background:#fff;color:#1f2a3d;border:1.5px solid #d6cab4}
+.hero .btn.secondary:hover{background:#f6f1e7}
+.heroMedia:before{border-color:rgba(201,167,101,.7)}
+.heroMedia img{box-shadow:0 34px 60px -34px rgba(60,45,30,.45)}
+.contact{background:#f6f1e7;color:#1f2a3d}
+.contact .label{color:#8a6a2c}.contact .label:before{background:#8a6a2c}
+.contact h2{color:#1f2a3d}
+.contact .lead,.fine{color:#5b5346}
+.tel{background:#22345a;color:#fff;box-shadow:none}
+.tel small{color:#e2c58c}
+.sms{border-color:#d6cab4;color:#1f2a3d;background:#fff}
+.sms:hover{background:#fdfbf7}
+.channels a{border-color:#e8dfcf;background:#fff}
+.channels a:hover{background:#fdfbf7;border-color:#c9a765}
+.channels .chText small{color:#5b5346}
+.channels .chText b{color:#1f2a3d}
+.channels a .chGo,.channels a span{color:#8a6a2c}
+.hubCard.call .ph{background:linear-gradient(135deg,#2f4677,#22345a)}
+.hubCard.call p{color:#ece5d8}
+.journeyGrid .journeyStep:not(:last-child):after{background:#22345a}
+.stickyCall .scIcon svg{fill:#22345a}
+@media(max-width:900px){.stickyCall{background:linear-gradient(135deg,#2f4677 0%,#22345a 70%)}}
+.journeyStep.s2,.quick a:nth-child(1){--c:#22345a;--k:#22345a;--t:#f6f1e7;--b:#e8dfcf;--a:#fff}
+.adminLink{color:#9a9080}
+
+/* 제목 글씨 고딕체 */
+:root{--serif:'SUIT','Pretendard','Malgun Gothic',sans-serif}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em}
+
+/* 독서모임 페이지 진한 띠도 밝게 */
+.okBand{background:var(--ivory);color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.okGrid p b{color:var(--gold-d)}
+.okNote{color:var(--muted)}
+.apply{background:var(--ivory);color:var(--ink)}
+.apply .label{color:var(--gold-d)}
+.apply .intro{color:var(--muted)}
+.form{background:#fff;border-color:var(--line)}
+.form h3{color:var(--gold-d)}
+.form small{color:var(--muted)}
+.apply .btn{background:var(--deep);color:#fff}
+.apply .btn:hover{background:#2f4677}
+.apply .btn.line{background:#fff;color:var(--ink);border-color:#d6cab4}
+.foot a{color:#e2c58c}
+.hero .btn.line{background:#fff;color:var(--ink);border:1.5px solid #d6cab4}
+.hero .btn.line:hover{background:var(--ivory)}
 </style></head>
 <body>
 <header class="top"><div class="wrap topIn"><a class="brand" href="index.html"><span class="brandMark">핼</span>핼미스마트센터</a>
