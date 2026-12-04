@@ -1,0 +1,26 @@
+{
+  "id": "/card",
+  "name": "이성애 명함 | 핼미스마트센터",
+  "short_name": "이성애 명함",
+  "description": "이성애 대표의 전자명함과 핼미스마트센터 안내",
+  "lang": "ko",
+  "start_url": "/card",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e1733",
+  "theme_color": "#16213f",
+  "icons": [
+    {
+      "src": "/card-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/card-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
