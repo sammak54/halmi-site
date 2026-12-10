@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>그림책 장면 맞히기 | 핼미 놀이터 | 핼미스마트센터</title>
+<meta name="description" content="그림과 한 줄 설명을 보고 어떤 그림책 이야기인지 맞혀 보는 어르신 책 놀이. 책 읽어 주는 핼미의 놀이터.">
+<link rel="canonical" href="https://helmi.kr/play-scene.html"><meta name="theme-color" content="#14233f">
+<link rel="stylesheet" href="play-quiz.css"></head>
+<body><main id="app"></main>
+<script>
+window.GAME = {
+  id: 'scene',
+  title: '그림책 장면 맞히기',
+  sub: '그림과 한 줄 설명을 보고 어떤 이야기인지 골라 보세요. 손주에게 읽어 준 그림책도 나옵니다.',
+  okWord: '그렇지! 맞았습니다',
+  cardName: '내 그림책 카드',
+  subjects: [
+    { name: '그림책 장면', icon: '🖼️', color: '#2f7d5b', types: ['scene'], pool: 'all', stages: [
+      { name: '우리 옛이야기', items: [
+        { img: 'img/story-simcheong.jpg', w: '심청전', m: '아버지 눈을 뜨게 하려고 바다에 몸을 던진 딸이 연꽃을 타고 돌아왔습니다.', x: '심청이는 왕비가 되어 잔치를 열었고, 그 자리에서 아버지가 눈을 떴습니다.' },
+        { img: 'img/story-heung.jpg', w: '흥부와 놀부', m: '다리 다친 제비를 고쳐 주었더니 제비가 박씨를 물어다 주었습니다.', x: '착한 흥부의 박에서는 보물이, 욕심쟁이 놀부의 박에서는 도깨비가 나왔습니다.' },
+        { img: 'img/story-haenim.jpg', w: '해님 달님', m: '호랑이에게 쫓기던 오누이가 동아줄을 타고 하늘로 올라갔습니다.', x: '오빠는 달이, 동생은 해가 되었다고 합니다.' },
+        { img: 'img/story-byeoljubu.jpg', w: '별주부전', m: '자라가 토끼를 바닷속 용궁으로 데려갔지만, 토끼가 꾀를 내어 빠져나왔습니다.', x: '토끼는 "간을 바위에 두고 왔다"는 꾀로 살아 돌아왔습니다.' },
+        { img: 'img/story-fairy.jpg', w: '선녀와 나무꾼', m: '사슴을 살려 준 나무꾼이 사슴의 말대로 선녀의 날개옷을 숨겼습니다.', x: '아이 셋을 낳기 전에는 날개옷을 돌려주지 말라는 말을 지키지 못했습니다.' }
+      ]},
+      { name: '세계 명작', items: [
+        { img: 'img/story-mermaid.jpg', w: '인어공주', m: '바닷속 공주가 목소리를 내주고 사람의 두 다리를 얻었습니다.', x: '안데르센이 쓴 동화입니다.' },
+        { img: 'img/story-duckling.jpg', w: '미운 오리 새끼', m: '못생겼다고 놀림받던 아기 새가 자라서 아름다운 백조가 되었습니다.', x: '안데르센이 쓴 동화입니다.' },
+        { img: 'img/story-hansel.jpg', w: '헨젤과 그레텔', m: '숲속에서 길을 잃은 오누이가 과자로 지은 집을 찾았습니다.', x: '그림 형제가 모은 이야기입니다. 오누이는 꾀를 내어 마녀에게서 빠져나왔습니다.' },
+        { img: 'img/story-redhood.jpg', w: '빨간 모자', m: '할머니 댁에 심부름 가던 소녀가 숲에서 늑대를 만났습니다.', x: '늑대는 할머니인 척 침대에 누워 소녀를 기다렸습니다.' },
+        { img: 'img/story-match.jpg', w: '성냥팔이 소녀', m: '추운 겨울밤, 성냥을 켤 때마다 그리운 할머니 모습이 보였습니다.', x: '안데르센이 쓴 동화입니다.' }
+      ]},
+      { name: '이솝 이야기와 동화', items: [
+        { img: 'img/story-ant.jpg', w: '개미와 베짱이', m: '여름 내내 일한 개미와 노래만 부른 베짱이가 겨울을 맞았습니다.', x: '이솝 이야기입니다. 미리 준비하는 마음을 일러 줍니다.' },
+        { img: 'img/story-pigs.jpg', w: '아기 돼지 삼 형제', m: '짚, 나무, 벽돌로 각각 집을 지은 세 형제를 늑대가 찾아왔습니다.', x: '벽돌집은 늑대가 아무리 불어도 무너지지 않았습니다.' },
+        { img: 'img/story-bears.jpg', w: '골디락스와 곰 세 마리', m: '곰 가족이 산책 간 사이 소녀가 들어와 죽을 맛보고 침대에서 잠들었습니다.', x: '너무 뜨겁지도, 차갑지도 않은 아기 곰 죽이 소녀 입에 딱 맞았습니다.' },
+        { img: 'img/story-sunwind.jpg', w: '해와 바람', m: '누가 나그네의 외투를 먼저 벗기는지 내기를 했습니다.', x: '이솝 이야기입니다. 세찬 바람이 아니라 볕이 외투를 벗겼습니다.' },
+        { img: 'img/story-bremen.jpg', w: '브레멘 음악대', m: '늙은 당나귀, 개, 고양이, 닭이 음악대가 되려고 길을 떠났습니다.', x: '그림 형제가 모은 이야기입니다. 네 동물은 도둑을 쫓아내고 그 집에서 살았습니다.' }
+      ]}
+    ]}
+  ]
+};
+</script>
+<script src="play-quiz.js"></script>
+</body></html>
