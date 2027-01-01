@@ -124,6 +124,19 @@ footer a{color:var(--gold)}
 .b3{background:linear-gradient(#e6f2d8,#c9e2b0);box-shadow:0 4px 0 #94b678}
 @media (max-width:360px){.who h1{font-size:34px}.who .ph{width:112px}.contact b{font-size:19px}}
 @media (prefers-reduced-motion:reduce){.orbit .ring{animation:none}}
+/* 네모 박스 */
+.box{margin:18px 12px 0;border:3px solid var(--gold);border-radius:16px;background:#1a2750;overflow:hidden;padding-bottom:18px}
+.box .who{padding:16px 14px 6px}.box .intro{padding:8px 14px 0}.box .badges{padding:12px 14px 0}
+.boxT{background:var(--gold);color:var(--navy);font-size:22px;font-weight:900;text-align:center;padding:8px 12px}
+.box .contact{padding:16px 12px 12px;gap:8px}.box .util{padding:0 12px}
+.box .sec{padding:0 12px}.box .sec>h2{background:var(--gold);color:var(--navy);margin:0 -12px;padding:8px 12px;font-size:22px;text-align:center}.box .sec>p.d{margin:12px 0}
+.box .sec>:last-child{margin-bottom:0}
+.slides{margin:18px 12px 0;border:3px solid var(--gold);border-radius:16px}
+.together{margin:18px 12px 0;border:3px solid var(--gold);border-radius:16px;background:#1a2750}
+.row,.svc{border:2px solid #cdb98c;border-left:7px solid var(--c)}
+.hero{padding:18px 12px 0}.box .badges{gap:6px;padding:12px 10px 0}.box .badges span{font-size:14px;padding:5px 9px;white-space:nowrap}
+.box .util #shareMsg:empty{display:none}
+/* 네모 박스 끝 */
 </style>
 </head>
 <body>
@@ -135,6 +148,7 @@ footer a{color:var(--gold)}
   <img class="tree" src="/card-main-2027.jpg?v=2" width="1080" height="1080" alt="핼미스마트센터. AI 시니어 독서 모임. 사진으로 글쓰기, 사진으로 내 이야기를 씁니다. 자이언트 인증 라이팅코치, 한국코치협회(KAC) 코치, 독서 길잡이 수료, 요약독서법 강사. 핼미스마트센터 마실책방지기 이성애 010-8942-4967" decoding="async">
 </header>
 
+<div class="box">
 <section class="who">
   <div class="ph"><img src="/profile.png" alt="이성애 대표 사진"></div>
   <div>
@@ -148,6 +162,10 @@ footer a{color:var(--gold)}
   <span>자이언트 인증 라이팅코치</span><span>한국코치협회(KAC) 코치</span>
 </div>
 
+</div>
+
+<div class="box">
+<div class="boxT">연락하기</div>
 <nav class="contact" aria-label="연락하기">
   <a href="tel:01089424967"><span class="ic" style="background:#16213f">📞</span><b>전화</b><small>걸기 ›</small></a>
   <a href="sms:01089424967"><span class="ic" style="background:#2e8b57">💬</span><b>문자</b><small>보내기 ›</small></a>
@@ -162,6 +180,8 @@ footer a{color:var(--gold)}
       <ol><li><b>갤럭시</b> 삼성 인터넷 또는 크롬 메뉴(≡ 또는 ⋮) → 「홈 화면에 추가」</li><li><b>아이폰</b> 사파리 공유 버튼 → 「홈 화면에 추가」</li></ol></div>
   </details>
   <p id="shareMsg" role="status"></p>
+</div>
+
 </div>
 
 <div class="slides" id="slides" aria-roledescription="장면 넘기기">
@@ -179,7 +199,7 @@ footer a{color:var(--gold)}
   <div class="dots" role="tablist" aria-label="장면 고르기"><button class="on" aria-label="1번 장면"></button><button aria-label="2번 장면"></button><button aria-label="3번 장면"></button></div>
 </div>
 
-<div class="line"></div>
+<div class="box">
 <section class="sec">
   <h2>이렇게 도와드려요</h2>
   <p class="d">궁금한 것을 눌러 자세히 보세요. 문의는 전화나 문자로 편하게 주세요.</p>
@@ -188,8 +208,9 @@ footer a{color:var(--gold)}
   <a class="svc" style="--c:#7b3fa0;--cs:#f3e9fa" href="/writing.html"><div class="k">글쓰기 수업</div><h3>내 이야기 한 편 쓰기</h3><p>사진 한 장에서 시작해 내 문장으로, 나만의 책까지 안내합니다.</p><span class="go">자세히 보기 ›</span></a>
   <a class="svc" style="--c:#2e7d5b;--cs:#e6f4ec" href="/books.html"><div class="k">핼미 서재</div><h3>핼미가 읽은 책</h3><p>블로그 책 이야기와 전자책 서재를 한눈에 둘러보세요.</p><span class="go">둘러보기 ›</span></a>
 </section>
+</div>
 
-<div class="line"></div>
+<div class="box">
 <section class="sec">
   <h2>이성애 작가의 책</h2>
   <p class="d">옆으로 밀어서 보세요.</p>
@@ -203,8 +224,9 @@ footer a{color:var(--gold)}
     <a href="https://www.yes24.com/product/goods/159168708"><img src="https://image.yes24.com/goods/159168708/XL" alt="" loading="lazy"><b>핼미가 전하는 컴퓨터 생활 용어</b><small>전자책 · 2025</small></a>
   </div>
 </section>
+</div>
 
-<div class="line"></div>
+<div class="box">
 <section class="sec">
   <h2>핼미 채널</h2>
   <p class="d">수업 소식과 책 이야기를 여기서 만나요.</p>
@@ -214,6 +236,7 @@ footer a{color:var(--gold)}
   <a class="row" style="--c:#d93025;--cs:#fde8e6" href="https://www.youtube.com/@sammak54"><span class="em">▶️</span><div><b>유튜브</b><small>핼미스마트센터</small></div><span class="pill">보기 ›</span></a>
   <a class="row" style="--c:#c13584;--cs:#fbe7f2" href="https://www.instagram.com/haelmi9"><span class="em">📷</span><div><b>인스타그램</b><small>@haelmi9</small></div><span class="pill">보기 ›</span></a>
 </section>
+</div>
 
 <section class="together">
   <h2>수업이 궁금하신가요?</h2>
